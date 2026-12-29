@@ -1,0 +1,166 @@
+:root {
+  --bg: #eef1ee;
+  --surface: #ffffff;
+  --ink: #17201b;
+  --muted: #59665e;
+  --line: #d3dad5;
+  --accent: #1c6b48;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 16px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+}
+
+.header p {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--bg);
+}
+
+button[type="submit"] {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+button[type="submit"]:hover {
+  background: #14523a;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.add-form,
+.edit-form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.add-form input,
+.edit-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 24px 0 12px;
+}
+
+.filters {
+  display: flex;
+  gap: 4px;
+}
+
+.filters button:hover {
+  background: var(--line);
+}
+
+.filters button[aria-pressed="true"] {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.count {
+  margin: 0;
+  color: var(--muted);
+}
+
+.list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.card label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.card input[type="checkbox"] {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+
+.card.done span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.empty {
+  margin: 0;
+  padding: 40px 16px;
+  border: 1px dashed #a9b5ad;
+  border-radius: 10px;
+  color: var(--muted);
+  text-align: center;
+}
